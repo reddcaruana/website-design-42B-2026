@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- The source URL we are looking from -->
+    <!-- This is because the css file is in another folder -->
+    <base href="/components/">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Forms 01: Basic Form</title>
+</head>
+<body>
+    
+    <main class="container">
+
+        <h1>
+            <a href="index.html">Components</a>
+            / Basic Form
+        </h1>
+
+        <!--
+            Form needs an action to know where to
+            send its information.
+
+            A form also needs to know how it will
+            send information using a method.
+            The options are "get" or "post".
+        -->
+        <form action="https://google.com/search" method="get">
+            <input type="search" name="q">
+            <button type="submit">Search Google</button>
+        </form>
+
+    </main>
+
+</body>
+</html>

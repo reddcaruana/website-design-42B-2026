@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- The source URL we are looking from -->
+    <!-- This is because the css file is in another folder -->
+    <base href="/components/">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Forms 02: Contact Form</title>
+</head>
+<body>
+    
+    <main class="container">
+
+        <h1>
+            <a href="index.html">Components</a>
+            / Contact Form
+        </h1>
+
+        <!--
+            Form needs an action to know where to
+            send its information.
+
+            A form also needs to know how it will
+            send information using a method.
+            The options are "get" or "post".
+        -->
+        <form action="mailto:support@example.com" method="post"
+                    enctype="text/plain" class="form card rounded">
+            
+            <h2>Customer Care</h2>
+
+            <div class="field">
+                <label for="name">Name:</label>
+                <input type="text" name="name" id="name" placeholder="Phil McKraken">
+            </div>
+
+            <div class="field">
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email" placeholder="name@example.com">
+            </div>
+
+            <div class="field">
+                <label for="topic">What do you need help with?</label>
+                <select name="topic" id="topic">
+                    <option value="" disabled selected>Choose a topic</option>
+                    <option value="delivery">Delivery</option>
+                    <option value="refund">Refund</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="message">Message:</label>
+                <textarea
+                    name="message"
+                    id="message"
+                    placeholder="Your message here."></textarea>
+            </div>
+
+            <div class="buttons">
+                <button type="reset">Clear form</button>
+                <button type="submit">Open email app</button>
+            </div>
+
+        </form>
+
+    </main>
+
+</body>
+</html>

@@ -279,3 +279,73 @@ ol, ul {
     background-color: transparent;
     border: 2px solid #bdeaff;
 }
+
+/******************** FORMS ********************/
+
+.form {
+    padding: 1rem;
+    max-width: 30rem;
+    margin-inline: auto;
+}
+
+.form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.2rem;
+}
+
+input, select, textarea, button {
+    font: inherit;
+    padding: 0.5rem;
+    border: 1px solid #718493;
+    border-radius: 4px;
+}
+
+input, select, textarea {
+    width: 100%;
+}
+
+.form .field {
+    margin-bottom: 1rem;
+}
+
+.form .buttons {
+    display: flex;
+    justify-content: end;
+    gap: 1rem;
+}
+
+button {
+    background-color: #202b35;
+    color: #e8e8e8;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #12191f;
+}
+
+button[type="submit"] {
+    background-color: #bdeaff;
+    color: #12191f;
+}
+
+button[type="submit"]:hover {
+    background-color: #8ed8f8;
+}
+
+.error {
+    background-color: #3b1c22;
+    color: #fca5a5;
+    padding: 0.5rem;
+    display: none;
+}
+
+:user-invalid {
+    border-color: #f87171;
+    background-color: #fca5a5;
+}
+
+:user-invalid + .error {
+    display: block;
+}
